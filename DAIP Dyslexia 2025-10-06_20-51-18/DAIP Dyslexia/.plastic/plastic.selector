@@ -1,0 +1,4 @@
+repository "DAIP Dyslexia 2025-10-06_20-51-18/DAIP Dyslexia@13469849229684@cloud"
+  path "/"
+    br "/main"
+    co "/main"
